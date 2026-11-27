@@ -1,0 +1,18 @@
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3099
+- Network:       http://192.168.29.21:3099
+- Environments: .env
+✓ Ready in 867ms
+✓ Running next.config.mjs took 43ms
+
+⚠ Slow filesystem detected. The benchmark took 2586ms. If \\?\D:\satyam persnal\All Project of satyam saxena\1.project of feb\2_portfolio\New folder\.next\dev is a network drive, consider moving it to a local folder.
+See more: https://nextjs.org/docs/app/guides/local-development
+○ Compiling / ...
+ GET / 200 in 445ms (next.js: 195ms, application-code: 250ms)
+ GET / 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /about 200 in 167ms (next.js: 16ms, application-code: 152ms)
+ GET /portfolio 200 in 83ms (next.js: 19ms, application-code: 64ms)
+(node:15352) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ GET /contact 200 in 66ms (next.js: 16ms, application-code: 50ms)
+ GET /testanimation 200 in 55ms (next.js: 14ms, application-code: 41ms)
